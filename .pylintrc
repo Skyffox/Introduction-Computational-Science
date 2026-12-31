@@ -1,0 +1,62 @@
+[MASTER]
+
+# Files and directories to ignore
+ignore=.git,__pycache__,venv,.venv,pyics
+
+# The scripts import shared and pyics relative to this directory
+source-roots=solutions
+
+
+[MESSAGES CONTROL]
+
+# plotting.py remembers --no-show in a global variable
+disable=global-statement
+
+
+[BASIC]
+
+# Naming conventions
+module-naming-style=snake_case
+function-naming-style=snake_case
+variable-naming-style=snake_case
+class-naming-style=PascalCase
+
+# Names that are allowed to differ from these styles
+good-names=i,j,k,ex,Run,_,_show_figures
+
+
+[TYPECHECK]
+
+# Model parameters that make_param() creates at runtime, and a matplotlib colormap
+generated-members=k,r,width,height,rule,langton,rainbow
+
+
+[VARIABLES]
+
+# euler_method() passes t and x to every derivative, also if they are not used
+ignored-argument-names=_.*|t|x
+
+
+[FORMAT]
+
+# Maximum line length
+max-line-length=180
+
+# Indentation
+indent-string='    '
+
+
+[DESIGN]
+
+# Maximum number of arguments for a function
+max-args=7
+max-positional-arguments=6
+
+# Maximum number of local variables
+max-locals=20
+
+# Maximum number of attributes for a class
+max-attributes=10
+
+# Maximum number of statements in a function
+max-statements=55

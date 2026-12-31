@@ -1,0 +1,4 @@
+matplotlib>=3.11
+networkx>=3.7
+numpy>=2.5
+scipy>=1.18  # Used by networkx for adjacency matrices.
